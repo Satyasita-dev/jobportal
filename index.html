@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Job Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <h2 class="logo">JobPortal</h2>
+      <ul>
+        <li><a href="#" id="allJobsLink" class="nav-link active">All Jobs</a></li>
+        <li><a href="#" id="dashboardLink" class="nav-link">Dashboard</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Public: All Jobs -->
+    <section id="allJobsSection" class="section visible">
+      <h2>Available Jobs</h2>
+      <div id="jobList" class="card-container"></div>
+    </section>
+
+    <!-- Dashboard: Add + Manage jobs (NO apply buttons here) -->
+    <section id="dashboardSection" class="section hidden">
+      <h2>Dashboard</h2>
+
+      <div class="form-container">
+        <input type="text" id="title" placeholder="Job Title" />
+        <input type="text" id="company" placeholder="Company" />
+        <input type="text" id="location" placeholder="Location" />
+        <input type="text" id="type" placeholder="Job Type" />
+        <textarea id="description" placeholder="Job Description"></textarea>
+        <button id="addJobBtn">Add Job</button>
+      </div>
+
+      <h3>Your Jobs</h3>
+      <div id="dashboardJobList" class="card-container"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
